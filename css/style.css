@@ -1,165 +1,44 @@
-/* Importazione Google Font - Caricato in modo assoluto */
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap');
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background-color: #F5F5F5;
-    font-family: 'Roboto Mono', monospace;
-    color: #000;
-    text-align: center;
-    -webkit-font-smoothing: antialiased;
-}
-
-/* RESET LINK - Via il blu e le sottolineature */
-a {
-    text-decoration: none;
-    color: inherit;
-    transition: opacity 0.2s;
-}
-
-a:hover {
-    opacity: 0.6;
-}
-
-/* TOP NAVIGATION */
-.top-nav {
-    display: flex;
-    justify-content: space-between;
-    padding: 30px;
-    font-weight: 700;
-    font-size: 14px;
-}
-
-.login {
-    color: #FF4500;
-}
-
-/* HERO SECTION - CENTRATURA E SOVRAPPOSIZIONE */
-.hero {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    margin-top: 10px;
-}
-
-/* FIX GRUMO: Selettore flessibile per il link SDR* Funziona sia con some.html che con /some/ */
-a[href*="some"] {
-    color: #FF4500 !important;
-    text-decoration: underline !important;
-    text-underline-offset: 5px;
-    text-decoration-thickness: 2px;
-    font-weight: 700;
-    text-transform: uppercase;
-}
-
-.profile-pic {
-    z-index: 2; /* Sopra il testo */
-}
-
-.profile-pic img {
-    width: 140px;
-    height: auto;
-    filter: grayscale(100%);
-    display: block;
-    margin-bottom: 20px; 
-}
-
-.vertical-title {
-    z-index: 1; /* Sotto la foto */
-    writing-mode: vertical-rl;
-    text-orientation: upright;
-    font-size: clamp(80px, 20vw, 120px);
-    color: #FF4500;
-    font-weight: 700;
-    letter-spacing: 40px; 
-    line-height: 0.8;
-    margin: 0 auto;
-}
-
-.brand-name {
-    font-weight: 700;
-    font-size: 14px;
-    margin-top: 10px;
-    letter-spacing: 1px;
-}
-
-/* MENU PRINCIPALE */
-.main-menu {
-    margin: 50px 0;
-}
-
-.row {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    font-weight: 700;
-    margin: 10px 0;
-    font-size: 18px;
-}
-
-.red-link, .red-icon {
-    color: #FF4500;
-}
-
-.eg {
-    font-weight: 400;
-    color: #888;
-}
-
-/* FOOTER E SOCIAL */
-.social-links a {
-    display: block;
-    color: #FF4500;
-    font-weight: 700;
-    margin: 5px 0;
-    font-size: 14px;
-}
-
-.email {
-    display: block;
-    color: #FF4500;
-    font-weight: 700;
-    margin: 30px 0;
-    text-decoration: underline;
-}
-
-.copy {
-    font-size: 10px;
-    margin-top: 40px;
-    padding-bottom: 50px;
-    letter-spacing: 1px;
-    opacity: 0.6;
-}
-
-/* --- VERSIONE DESKTOP --- */
-@media (min-width: 1024px) {
-    .container {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        height: 100vh;
-        max-width: 1200px;
-        margin: 0 auto;
-        align-items: center;
-    }
-
-    .hero {
-        margin-top: 0;
-    }
-
-    .main-menu, .socials {
-        text-align: left;
-        padding-left: 80px;
-    }
-
-    .row {
-        justify-content: flex-start;
-        font-size: 28px;
-    }
+:root{--bg:#f2f2f2;--ink:#000;--mute:#6b6b6b;--pad:clamp(16px,3vw,40px)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 clamp(15px,1.1vw,17px)/1.45 "Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.link{border-bottom:1px solid var(--ink);padding-bottom:2px}
+.link:hover{opacity:.55}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;gap:12px var(--pad);padding:18px var(--pad);font-size:13px;align-items:baseline}
+.nav .mid{display:flex;gap:clamp(14px,2.5vw,32px)}
+.nav .end{justify-self:end}
+.big{font-weight:500;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;overflow-wrap:break-word}
+.hero{padding:clamp(32px,8vw,110px) var(--pad) var(--pad)}
+.hero h1{font-size:clamp(3rem,14.5vw,13rem)}
+.hero h1 .ind{display:block;padding-left:clamp(0px,12vw,200px)}
+.hero-meta{display:grid;grid-template-columns:repeat(12,1fr);gap:16px var(--pad);margin-top:clamp(28px,5vw,64px);align-items:start}
+.hero-meta p{grid-column:1/span 5;max-width:32ch;font-size:13px}
+.hero-meta .arrow{grid-column:7/span 2;font-size:clamp(2rem,4vw,3.5rem);line-height:1}
+.hero-meta .scroll{grid-column:10/span 3;justify-self:end;font-size:13px}
+.row{display:grid;grid-template-columns:repeat(12,1fr);gap:20px var(--pad);padding:clamp(32px,6vw,80px) var(--pad);border-top:1px solid var(--ink)}
+.row>.lab{grid-column:1/span 4;font-size:13px}
+.row>.body{grid-column:5/span 8}
+.statement{font-size:clamp(2.1rem,8vw,7.5rem)}
+.photo{aspect-ratio:4/5;background:#dcdcdc;display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--mute);max-width:420px;margin-bottom:28px}
+.photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.text{max-width:62ch;font-size:clamp(1.05rem,1.6vw,1.5rem);line-height:1.35}
+.list a{display:block;border-top:1px solid var(--ink);padding:14px 0;font-size:clamp(1.3rem,3vw,2.6rem);font-weight:500;letter-spacing:-.03em;line-height:1.05}
+.list a:last-child{border-bottom:1px solid var(--ink)}
+.list a:hover{padding-left:12px}
+.list small{display:block;font-size:13px;font-weight:400;letter-spacing:0;color:var(--mute);margin-top:6px}
+.manifesto{list-style:none;counter-reset:m;max-width:62ch}
+.manifesto li{counter-increment:m;border-top:1px solid var(--ink);padding:12px 0 12px 3.2ch;position:relative;font-size:clamp(1rem,1.4vw,1.2rem)}
+.manifesto li::before{content:counter(m);position:absolute;left:0;font-size:12px;top:16px}
+.foot{display:grid;grid-template-columns:repeat(12,1fr);gap:20px var(--pad);padding:var(--pad);border-top:1px solid var(--ink);font-size:13px}
+.foot>div{grid-column:span 4}
+.foot a{display:block;margin-bottom:4px;overflow-wrap:anywhere}
+.foot .mute{color:var(--mute)}
+@media(max-width:720px){
+.nav{grid-template-columns:1fr auto}.nav .mid{grid-column:1/-1;grid-row:2}
+.hero h1 .ind{padding-left:8vw}
+.hero-meta p{grid-column:1/span 9}.hero-meta .arrow{grid-column:1/span 3;grid-row:2}.hero-meta .scroll{grid-column:7/span 6;grid-row:2;align-self:end}
+.row>.lab,.row>.body{grid-column:1/-1}
+.foot>div{grid-column:1/-1}
 }
