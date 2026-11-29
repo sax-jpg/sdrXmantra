@@ -42,3 +42,6 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .row>.lab,.row>.body{grid-column:1/-1}
 .foot>div{grid-column:1/-1}
 }
+
+.brand::after,.hero h1 .ind::after{content:"\00AE"}
+.hero h1 .ind::after{font-size:.35em;vertical-align:top}

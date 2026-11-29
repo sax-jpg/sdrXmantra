@@ -8,13 +8,19 @@ content:
     format: yaml
     path: _data/site.yml
     fields:
+      - { name: lang, label: Lingua del sito (en oppure it), type: string }
+      - { name: job_title, label: Titolo professionale (per Google e titolo pagine), type: string }
       - { name: role, label: Descrizione sotto il nome, type: string }
+      - { name: tagline, label: Frase di presentazione (pagina About), type: string }
       - { name: statement, label: Frase grande, type: string }
       - { name: about, label: About (descrizione di te), type: text }
+      - { name: about_more, label: About esteso (pagina About), type: text }
       - { name: photo, label: Foto (sezione About), type: image }
       - { name: manifesto, label: Manifesto (una frase per riga), type: string, list: true }
       - { name: quote_note, label: Nota sul preventivo (pagina Contact), type: text }
       - { name: email, label: Email, type: string }
+      - { name: linkedin, label: Link LinkedIn, type: string }
+      - { name: instagram, label: Link Instagram, type: string }
       - { name: tiktok, label: Link TikTok, type: string }
       - { name: youtube, label: Link YouTube, type: string }
       - { name: home_description, label: Descrizione per Google (home), type: text }

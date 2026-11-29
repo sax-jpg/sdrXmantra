@@ -1,26 +1,26 @@
 ---
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ site.data.site.lang | default: 'en' }}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sabatino De Rosa | Creative Director & Co-Founder of Mantra Agency</title>
+<title>Sabatino De Rosa | {{ site.data.site.job_title | default: "Operations & Process Management · Co-Founder of Mantra Agency" | escape }}</title>
 <meta name="description" content="{{ site.data.site.home_description | escape }}">
 <link rel="canonical" href="https://sabatinoderosa.com/">
-<meta property="og:type" content="website"><meta property="og:title" content="Sabatino De Rosa | Creative Director & Co-Founder of Mantra Agency"><meta property="og:description" content="{{ site.data.site.home_description | escape }}"><meta property="og:url" content="https://sabatinoderosa.com/"><meta property="og:site_name" content="Sabatino De Rosa">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="Sabatino De Rosa | {{ site.data.site.job_title | default: "Operations & Process Management · Co-Founder of Mantra Agency" | escape }}"><meta property="og:description" content="{{ site.data.site.home_description | escape }}"><meta property="og:url" content="https://sabatinoderosa.com/"><meta property="og:site_name" content="Sabatino De Rosa">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sabatinoderosa.com/og-image.png"><meta property="og:image" content="https://sabatinoderosa.com/og-image.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap">
 <link rel="stylesheet" href="/css/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sabatino De Rosa","url":"https://sabatinoderosa.com/","jobTitle":"Creative Director & Co-Founder","worksFor":{"@type":"Organization","name":"Mantra Agency","url":"https://mantragency.com"},"sameAs":["{{ site.data.site.tiktok }}","{{ site.data.site.youtube }}"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://sabatinoderosa.com/#person","name":"Sabatino De Rosa","alternateName":["Sabatino DeRosa","SDR*"],"url":"https://sabatinoderosa.com/","jobTitle":{{ site.data.site.job_title | default: "Operations & Process Management · Co-Founder of Mantra Agency" | jsonify }},"description":{{ site.data.site.tagline | default: "I design how people, processes and creativity work together." | jsonify }},"image":"{% if site.data.site.photo and site.data.site.photo != "" %}https://sabatinoderosa.com{{ site.data.site.photo }}{% else %}https://sabatinoderosa.com/og-image.png{% endif %}","worksFor":{"@type":"Organization","name":"Mantra Agency","url":"https://mantragency.com"},"sameAs":[{% assign sa = site.data.site.linkedin | append: "|" | append: site.data.site.instagram | append: "|" | append: site.data.site.tiktok | append: "|" | append: site.data.site.youtube | split: "|" | where_exp: "u","u != ''" %}{% for u in sa %}"{{ u }}"{% unless forloop.last %},{% endunless %}{% endfor %}]},{"@type":"WebSite","@id":"https://sabatinoderosa.com/#website","url":"https://sabatinoderosa.com/","name":"Sabatino De Rosa","alternateName":"SDR*","publisher":{"@id":"https://sabatinoderosa.com/#person"}}]}</script>
 </head>
 <body>
-<header class="nav"><a href="/" aria-label="Sabatino De Rosa, home">Sabatino De Rosa&reg;</a><nav class="mid" aria-label="Main"><a href="/#about">About</a><a href="/manifesto/">Manifesto</a><a href="/contact/">Contact</a></nav><a class="end link" href="/contact/">Work with me</a></header>
+<header class="nav"><a class="brand" href="/" aria-label="Sabatino De Rosa, home">Sabatino De Rosa</a><nav class="mid" aria-label="Main"><a href="/about/">About</a><a href="/manifesto/">Manifesto</a><a href="/contact/">Contact</a></nav><a class="end link" href="/contact/">Work with me</a></header>
 <main>
 <section class="hero">
-<h1 class="big"><span>Sabatino</span><span class="ind">De Rosa&reg;</span></h1>
+<h1 class="big"><span>Sabatino</span><span class="ind">De Rosa</span></h1>
 <div class="hero-meta"><p>{{ site.data.site.role | escape }}</p><span class="arrow" aria-hidden="true">&darr;</span><a class="scroll link" href="#about">(Scroll)</a></div>
 </section>
 <section class="row"><p class="big statement" style="grid-column:1/-1">{{ site.data.site.statement | escape }}&reg;</p></section>
@@ -29,6 +29,7 @@
 <div class="body">
 {% if site.data.site.photo and site.data.site.photo != "" %}<div class="photo"><img src="{{ site.data.site.photo }}" alt="Sabatino De Rosa" width="840" height="1050"></div>{% else %}<div class="photo" role="img" aria-label="Photo placeholder">(Your photo)</div>{% endif %}
 <p class="text">{{ site.data.site.about | escape }}</p>
+<p style="margin-top:24px"><a class="link" href="/about/">Read more</a></p>
 </div>
 </section>
 <section class="row">
@@ -36,6 +37,6 @@
 <div class="body list"><a href="/contact/">Get in touch</a><a href="/manifesto/">Read the manifesto</a><a href="https://mantragency.com" rel="noopener">See Mantra Agency</a></div>
 </section>
 </main>
-<footer class="foot"><div><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a><a href="{{ site.data.site.tiktok }}" rel="me noopener">TikTok</a><a href="{{ site.data.site.youtube }}" rel="me noopener">YouTube</a></div><div><a href="https://mantragency.com" rel="noopener">Mantra Agency</a><a href="https://movidaintour.it" rel="noopener">Movida In Tour</a></div><div class="mute">&copy; 2026 Sabatino De Rosa<br>Find your mantra and stick to it.</div></footer>
+<footer class="foot"><div><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a>{% if site.data.site.linkedin and site.data.site.linkedin != "" %}<a href="{{ site.data.site.linkedin }}" rel="me noopener">LinkedIn</a>{% endif %}{% if site.data.site.instagram and site.data.site.instagram != "" %}<a href="{{ site.data.site.instagram }}" rel="me noopener">Instagram</a>{% endif %}{% if site.data.site.tiktok and site.data.site.tiktok != "" %}<a href="{{ site.data.site.tiktok }}" rel="me noopener">TikTok</a>{% endif %}{% if site.data.site.youtube and site.data.site.youtube != "" %}<a href="{{ site.data.site.youtube }}" rel="me noopener">YouTube</a>{% endif %}</div><div><a href="https://mantragency.com" rel="noopener">Mantra Agency</a><a href="https://movidaintour.it" rel="noopener">Movida In Tour</a></div><div class="mute">&copy; 2026 Sabatino De Rosa<br>Find your mantra and stick to it.</div></footer>
 </body>
 </html>

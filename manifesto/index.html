@@ -1,7 +1,7 @@
 ---
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ site.data.site.lang | default: 'en' }}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -9,19 +9,19 @@
 <meta name="description" content="37 ways to describe Sabatino De Rosa, Creative Director and Co-Founder of Mantra Agency.">
 <link rel="canonical" href="https://sabatinoderosa.com/manifesto/">
 <meta property="og:type" content="website"><meta property="og:title" content="Manifesto: 37 ways to be me | Sabatino De Rosa"><meta property="og:description" content="37 ways to describe Sabatino De Rosa, Creative Director and Co-Founder of Mantra Agency."><meta property="og:url" content="https://sabatinoderosa.com/manifesto/"><meta property="og:site_name" content="Sabatino De Rosa">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sabatinoderosa.com/og-image.png"><meta property="og:image" content="https://sabatinoderosa.com/og-image.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap">
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-<header class="nav"><a href="/" aria-label="Sabatino De Rosa, home">Sabatino De Rosa&reg;</a><nav class="mid" aria-label="Main"><a href="/#about">About</a><a href="/manifesto/">Manifesto</a><a href="/contact/">Contact</a></nav><a class="end link" href="/contact/">Work with me</a></header>
+<header class="nav"><a class="brand" href="/" aria-label="Sabatino De Rosa, home">Sabatino De Rosa</a><nav class="mid" aria-label="Main"><a href="/about/">About</a><a href="/manifesto/">Manifesto</a><a href="/contact/">Contact</a></nav><a class="end link" href="/contact/">Work with me</a></header>
 <main>
 <section class="hero"><h1 class="big" style="font-size:clamp(2.6rem,11vw,10rem)">37 ways<br>to be me&reg;</h1></section>
 <section class="row"><h2 class="lab" style="font-weight:400">(The list)</h2>
 <div class="body"><ol class="manifesto">{% for p in site.data.site.manifesto %}<li>{{ p | escape }}</li>{% endfor %}</ol></div></section>
 </main>
-<footer class="foot"><div><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a><a href="{{ site.data.site.tiktok }}" rel="me noopener">TikTok</a><a href="{{ site.data.site.youtube }}" rel="me noopener">YouTube</a></div><div><a href="https://mantragency.com" rel="noopener">Mantra Agency</a><a href="https://movidaintour.it" rel="noopener">Movida In Tour</a></div><div class="mute">&copy; 2026 Sabatino De Rosa<br>Find your mantra and stick to it.</div></footer>
+<footer class="foot"><div><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a>{% if site.data.site.linkedin and site.data.site.linkedin != "" %}<a href="{{ site.data.site.linkedin }}" rel="me noopener">LinkedIn</a>{% endif %}{% if site.data.site.instagram and site.data.site.instagram != "" %}<a href="{{ site.data.site.instagram }}" rel="me noopener">Instagram</a>{% endif %}{% if site.data.site.tiktok and site.data.site.tiktok != "" %}<a href="{{ site.data.site.tiktok }}" rel="me noopener">TikTok</a>{% endif %}{% if site.data.site.youtube and site.data.site.youtube != "" %}<a href="{{ site.data.site.youtube }}" rel="me noopener">YouTube</a>{% endif %}</div><div><a href="https://mantragency.com" rel="noopener">Mantra Agency</a><a href="https://movidaintour.it" rel="noopener">Movida In Tour</a></div><div class="mute">&copy; 2026 Sabatino De Rosa<br>Find your mantra and stick to it.</div></footer>
 </body>
 </html>
