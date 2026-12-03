@@ -45,3 +45,15 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 
 .brand::after,.hero h1 .ind::after{content:"\00AE"}
 .hero h1 .ind::after{font-size:.35em;vertical-align:top}
+
+.lp{min-height:100vh;min-height:100dvh;width:100%;max-width:1100px;margin:0 auto;display:flex;flex-direction:column;justify-content:center;padding:max(var(--pad),env(safe-area-inset-top)) var(--pad) max(var(--pad),env(safe-area-inset-bottom))}
+.lp h1{font-size:clamp(3rem,15vw,9rem);margin-bottom:clamp(28px,6vw,64px)}
+.lp h1 .ind{display:block;padding-left:clamp(0px,10vw,160px)}
+.lp h1 .ind::after{content:"\00AE";font-size:.3em;vertical-align:top}
+.lp-list{counter-reset:n;border-bottom:1px solid var(--ink)}
+.lp-list a{counter-increment:n;display:grid;grid-template-columns:3ch 1fr auto;align-items:center;gap:clamp(10px,2vw,24px);border-top:1px solid var(--ink);padding:clamp(16px,3vw,26px) 0;font-size:clamp(1.5rem,6vw,3rem);font-weight:500;letter-spacing:-.04em;line-height:1;text-transform:uppercase;transition:background .15s,color .15s,padding .15s}
+.lp-list a i{font-style:normal;font-size:12px;font-weight:400;letter-spacing:0}
+.lp-list a i::before{content:counter(n,decimal-leading-zero)}
+.lp-list a svg{width:clamp(22px,4vw,40px);height:auto}
+.lp-list a.new,.lp-list a:hover,.lp-list a:active{background:var(--ink);color:var(--bg);padding-left:14px;padding-right:14px}
+.lp-list a.new:hover,.lp-list a.new:active{background:var(--bg);color:var(--ink)}

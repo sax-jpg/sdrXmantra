@@ -23,4 +23,5 @@ content:
       - { name: instagram, label: Link Instagram, type: string }
       - { name: tiktok, label: Link TikTok, type: string }
       - { name: youtube, label: Link YouTube, type: string }
+      - { name: youtube_latest, label: Link ultimo video YouTube (pagina Link), type: string }
       - { name: home_description, label: Descrizione per Google (home), type: text }

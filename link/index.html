@@ -1,0 +1,25 @@
+---
+---
+<!DOCTYPE html>
+<html lang="{{ site.data.site.lang | default: 'en' }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Links | Sabatino De Rosa</title>
+<meta name="description" content="All the links of Sabatino De Rosa.">
+<meta name="robots" content="noindex, follow"><link rel="canonical" href="https://sabatinoderosa.com/link/">
+<meta property="og:type" content="website"><meta property="og:title" content="Links | Sabatino De Rosa"><meta property="og:description" content="All the links of Sabatino De Rosa."><meta property="og:url" content="https://sabatinoderosa.com/link/"><meta property="og:site_name" content="Sabatino De Rosa">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://sabatinoderosa.com/og-image.png"><meta property="og:image" content="https://sabatinoderosa.com/og-image.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+
+</head>
+<body>
+<main class="lp">
+<h1 class="big"><span>Sabatino</span><span class="ind">De Rosa</span></h1>
+<nav class="lp-list" aria-label="Links">{% assign yl = site.data.site.youtube_latest %}{% unless yl and yl != "" %}{% if site.data.site.youtube and site.data.site.youtube != "" %}{% assign yl = site.data.site.youtube | append: "/videos" %}{% else %}{% assign yl = "" %}{% endif %}{% endunless %}{% if yl != "" %}<a class="new" href="{{ yl }}" rel="noopener"><i></i><span>Latest YouTube video</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>{% endif %}{% if site.data.site.youtube and site.data.site.youtube != "" %}<a href="{{ site.data.site.youtube }}" rel="me noopener"><i></i><span>YouTube</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>{% endif %}{% if site.data.site.linkedin and site.data.site.linkedin != "" %}<a href="{{ site.data.site.linkedin }}" rel="me noopener"><i></i><span>LinkedIn</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>{% endif %}{% if site.data.site.instagram and site.data.site.instagram != "" %}<a href="{{ site.data.site.instagram }}" rel="me noopener"><i></i><span>Instagram</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>{% endif %}{% if site.data.site.tiktok and site.data.site.tiktok != "" %}<a href="{{ site.data.site.tiktok }}" rel="me noopener"><i></i><span>TikTok</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a>{% endif %}<a href="https://sabatinoderosa.com/" rel="noopener"><i></i><span>Website</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4M7 4h13v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg></a></nav>
+</main>
+</body>
+</html>
